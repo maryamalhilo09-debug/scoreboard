@@ -1,0 +1,68 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    text-align: center;
+    background: #1B244A;
+}
+
+@font-face {
+    font-family: digital-7;
+    src: url(digital-7.ttf) format("truetype");
+}
+
+h3 {
+    color: #EEEEEE;
+    font-size: 40px;
+    margin: 70px auto 25px auto;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.counter {
+   font-family: digital-7;
+   height: 120px;
+   width: 155px;
+   font-size: 103px;
+   color: #F94F6D;
+   background: #080001;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: ;
+}
+
+.add-buttons {
+    margin: 25px auto 10px auto;
+}
+
+button {
+     font-size: 25px;
+     background: none;
+     color: #9AABD8;
+     border: 2px solid #9AABD8;
+     border-radius: 5px;
+}
+
+.add {
+     font-family: digital-7;
+     height: 50px;
+     width: 48px;
+}
+
+#reset-btn {
+     padding: 5px 10px;
+}
+
+button:hover {
+    background: #121933;
+}
